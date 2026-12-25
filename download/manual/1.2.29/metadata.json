@@ -1,0 +1,46 @@
+{
+  "schema": "bnest-manual-download-v1",
+  "version": "1.2.29",
+  "channel": "manual-rc",
+  "auto_update": false,
+  "official_auto_latest_at_review": "1.2.28",
+  "installer_sha256": "d018b5e221cc886bb15b8b4b444a90c508e9302006489346694493aecec14907",
+  "installer_bytes": 4765184,
+  "authenticode": "NotSigned",
+  "platform": "Windows x64",
+  "runtime_verified": "CorelDRAW 2021 x64",
+  "copied_profile_qa": [
+    "CorelDRAW 2021 x64",
+    "CorelDRAW 2024 x64"
+  ],
+  "fresh54_strict": 54,
+  "fresh54_expected": 54,
+  "state": "manual_rc",
+  "manual_download_path": "/bnest/download/manual/1.2.29/bNest-Setup.exe",
+  "timed_quality_variability_reviewed": true,
+  "known_same_engine_practical_loss_count": 1,
+  "historical_qa": {
+    "strict_cases": 54,
+    "parts": 2787,
+    "previous_same_engine_total_sheets": 98,
+    "fresh_total_sheets": 99,
+    "original_M24_before": 7,
+    "original_M24_fresh": 8,
+    "confirm_reference": 7,
+    "confirm_candidate": 7,
+    "original_loss_retained": true
+  },
+  "changes": [
+    "Faster Apply of already solved layouts",
+    "Source selection recovery after successful rollback",
+    "Safe DeleteToolbar guard retained",
+    "Previously tested hybrid solver retained unchanged"
+  ],
+  "apply_only_fixed_plan_median_s": {
+    "before": 14.480757,
+    "after": 7.7163,
+    "matched_pairs": 5,
+    "pieces": 1000,
+    "not_solver_time": true
+  }
+}
