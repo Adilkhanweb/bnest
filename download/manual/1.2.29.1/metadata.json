@@ -1,0 +1,11 @@
+{
+  "schema": "bnest-manual-download-v1",
+  "version": "1.2.29.1",
+  "channel": "manual-rc",
+  "auto_update": false,
+  "official_auto_latest_at_review": "1.2.28",
+  "installer_sha256": "dcb849b3e451ebd4e5b3c179c7dc7700383dac5c53ecb5b6764b682e7bb508c1",
+  "installer_bytes": 5882880,
+  "engine_version": "1.2.29",
+  "authenticode": false
+}
